@@ -3,4 +3,13 @@
 }
 <h1>@ViewData["Title"]</h1>
 
+<div class="row mb-3">
+    <p>Reportes:</p>
+    <div class="col">
+        <!--<button type="submit" class="btn btn-success">Excel</button>-->
+        <a href="@Url.Action("Privacy2", "Home")" class="btn btn-success">Excel</a>
+        <button class="btn btn-danger">PDF</button>
+    </div>
+</div>
+
 <p>Use this page to detail your site's privacy policy.</p>
