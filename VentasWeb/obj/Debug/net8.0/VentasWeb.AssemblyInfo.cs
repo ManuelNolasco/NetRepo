@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VentasWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+509b5ee5f78a390c6e525660cb35434a36296e71")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f256dd6698b06c79de259b97a8b676161f103b0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("VentasWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VentasWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

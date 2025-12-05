@@ -1,0 +1,24 @@
+@model Venta
+@{
+    ViewData["Title"] = "Detalle de venta";
+}
+<h2>@ViewData["Title"]</h2>
+
+<p>Id: @Model.Id</p>
+<p>Fecha: @Model.Fecha</p>
+
+<table>
+    <thead>
+        <tr><th>Producto</th><th>Precio</th><th>Cantidad</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var d in Model.Detalles)
+        {
+            <tr>
+                <td>@d.Producto</td>
+                <td>@d.Precio</td>
+                <td>@d.Cantidad</td>
+            </tr>
+        }
+    </tbody>
+</table>
